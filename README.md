@@ -1,4 +1,4 @@
-# ⚙️ Predictive Maintenance — AI4I 2020
+# Predictive Maintenance — AI4I 2020
 
 Проект по **предиктивному обслуживанию промышленного оборудования** на датасете **AI4I 2020 Predictive Maintenance Dataset** (UCI Machine Learning Repository).
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 🎯 Цель проекта
+## Цель проекта
 
 Решить прикладную промышленную задачу:
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 💰 Бизнес-ценность
+## Бизнес-ценность
 
 | Эффект | Описание |
 |--------|----------|
@@ -30,7 +30,7 @@
 
 ---
 
-## 📊 Датасет
+## Датасет
 
 **AI4I 2020 Predictive Maintenance Dataset** — синтетический, но реалистичный промышленный набор:
 
@@ -208,34 +208,6 @@ streamlit run app/streamlit_app.py
 
 ---
 
-### Вкладка «Обзор проекта»
-
-```
-[СКРИНШОТ: app — вкладка Обзор проекта]
-reports/figures/screenshot_overview.png
-```
-
-### Вкладка «Анализ данных»
-
-```
-[СКРИНШОТ: app — вкладка Анализ данных]
-reports/figures/screenshot_eda.png
-```
-
-### Вкладка «Предсказание отказа»
-
-```
-[СКРИНШОТ: app — вкладка Предсказание (зелёный / жёлтый / красный риск)]
-reports/figures/screenshot_prediction.png
-```
-
-### Вкладка «Мониторинг модели»
-
-```
-[СКРИНШОТ: app — метрики, confusion matrix, feature importance]
-reports/figures/screenshot_monitoring.png
-```
-
 ### Графики из pipeline
 
 | Файл | Содержание |
@@ -284,7 +256,7 @@ reports/figures/screenshot_monitoring.png
 
 ---
 
-## 👤 Автор – Захар Березин
+## Автор – Захар Березин
 
 ```bash
 # Быстрый старт
