@@ -1,0 +1,65 @@
+{
+  "best_model": "Random Forest",
+  "comparison": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.984,
+      "Precision": 0.725,
+      "Recall": 0.8529411764705882,
+      "F1-score": 0.7837837837837838,
+      "ROC-AUC": 0.9839734806966265
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.86,
+      "Precision": 0.17682926829268292,
+      "Recall": 0.8529411764705882,
+      "F1-score": 0.29292929292929293,
+      "ROC-AUC": 0.9353915479235172
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.986,
+      "Precision": 0.7702702702702703,
+      "Recall": 0.8382352941176471,
+      "F1-score": 0.8028169014084507,
+      "ROC-AUC": 0.9785272804774083
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.991,
+      "Precision": 0.9166666666666666,
+      "Recall": 0.8088235294117647,
+      "F1-score": 0.859375,
+      "ROC-AUC": 0.9672200401899891
+    }
+  ],
+  "best_metrics": {
+    "accuracy": 0.984,
+    "precision": 0.725,
+    "recall": 0.8529411764705882,
+    "f1": 0.7837837837837838,
+    "roc_auc": 0.9839734806966265,
+    "confusion_matrix": [
+      [
+        1910,
+        22
+      ],
+      [
+        10,
+        58
+      ]
+    ]
+  },
+  "feature_names": [
+    "air_temperature",
+    "process_temperature",
+    "rotational_speed",
+    "torque",
+    "tool_wear",
+    "temp_diff",
+    "power",
+    "wear_intensity",
+    "type_encoded"
+  ]
+}

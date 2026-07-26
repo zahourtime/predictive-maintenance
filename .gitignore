@@ -1,0 +1,53 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Data (крупный датасет — пользователь кладёт сам)
+# Раскомментируйте, если не хотите коммитить CSV:
+# data/*.csv
+# data/**
+# !data/.gitkeep
+
+# Обученные модели (можно закоммитить best_model для демо)
+# models/*.joblib
+# models/*.pkl
+
+# Логи и временные файлы
+*.log
+*.tmp
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Отчёты (опционально)
+# reports/figures/*.png
