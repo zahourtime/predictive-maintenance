@@ -66,7 +66,7 @@
 
 ---
 
-## 📁 Структура проекта
+## Структура проекта
 
 ```text
 Predictive Maintenance/
@@ -93,7 +93,7 @@ Predictive Maintenance/
 
 ---
 
-## 🚀 Установка и запуск
+## Установка и запуск
 
 ### 1. Клонирование / переход в папку
 
@@ -162,7 +162,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 🧠 Методология
+## Методология
 
 ### Feature Engineering (обязательные признаки)
 
@@ -190,7 +190,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 📈 Результаты моделей
+## Результаты моделей
 
 Метрики на hold-out **20%** (stratify, `random_state=42`) после `python train_pipeline.py`:
 
@@ -207,10 +207,6 @@ streamlit run app/streamlit_app.py
 Актуальные цифры всегда в `models/metrics.json`. Модель: `models/best_model.joblib`.
 
 ---
-
-## 🖼️ Скриншоты дашборда
-
-> Вставьте сюда скриншоты после запуска Streamlit (для портфолио и защиты).
 
 ### Вкладка «Обзор проекта»
 
@@ -252,7 +248,7 @@ reports/figures/screenshot_monitoring.png
 
 ---
 
-## 🛠️ Стек технологий
+## Стек технологий
 
 - **Python 3.9+**
 - **pandas**, **numpy**, **scikit-learn**, **XGBoost**
@@ -264,7 +260,7 @@ reports/figures/screenshot_monitoring.png
 
 ---
 
-## ✨ Возможные улучшения
+## Возможные улучшения
 
 1. **SHAP / LIME** — локальные объяснения предсказания для инженера  
 2. **Подбор порога** decision threshold под стоимость FN/FP  
@@ -277,7 +273,7 @@ reports/figures/screenshot_monitoring.png
 
 ---
 
-## 📝 Замечания для комиссии / преподавателей
+## Замечания
 
 - Код модульный (`src/`), с **type hints** и **docstring**’ами  
 - Комментарии на **русском** в ключевых местах  
@@ -288,16 +284,7 @@ reports/figures/screenshot_monitoring.png
 
 ---
 
-## 📄 Лицензия данных
-
-Датасет AI4I 2020 распространяется согласно условиям UCI ML Repository.  
-Проектный код — учебный / портфолио.
-
----
-
-## 👤 Автор
-
-Студенческий портфолио-проект · трек «Цифровые технологии в промышленности»
+## 👤 Автор – Захар Березин
 
 ```bash
 # Быстрый старт
